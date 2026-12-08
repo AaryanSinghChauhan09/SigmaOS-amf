@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-amf: AMD Advanced Media Framework model.
 //!
 //! Real implementation: encoders, streams, validation.

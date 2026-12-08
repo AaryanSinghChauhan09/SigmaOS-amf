@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sigmaos-amf — CLI over the Amf entity store.
 //!
 //! Commands per entity (encoder (Encoder), stream (Stream)):
