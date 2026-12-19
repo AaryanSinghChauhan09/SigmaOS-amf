@@ -1,6 +1,6 @@
 ---
 name: sigmaos-amf-maintenance
-description: Maintain SigmaOS-amf (system): AMD Advanced Media Framework model.
+description: "Maintain SigmaOS-amf (system): AMD Advanced Media Framework model."
 ---
 
 # SigmaOS-amf Maintenance & Parity Skill
