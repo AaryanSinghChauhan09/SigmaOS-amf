@@ -1,6 +1,6 @@
 # SigmaOS-amf
 
-GitHub description is a placeholder; component scope remains unclassified.
+AMD Advanced Media Framework model.
 
 - **Category:** Device Drivers
 - **Engine:** hardware_driver
