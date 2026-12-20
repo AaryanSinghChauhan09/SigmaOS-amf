@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** AMD Advanced Media Framework model.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-amf` · Version `0.1.0` · Kind `hardware_driver` · Category `Device Drivers`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
