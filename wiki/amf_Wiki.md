@@ -4,7 +4,7 @@ AMD Advanced Media Framework model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-amf`
 - **Maturity:** Implemented
 - **Language:** rust
 
