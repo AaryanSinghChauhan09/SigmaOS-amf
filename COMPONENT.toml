@@ -7,7 +7,7 @@ description = "AMD Advanced Media Framework model."
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-amf"]
 depends_on = []
 
 [maturity]
